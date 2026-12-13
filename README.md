@@ -16,7 +16,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Model berada di `model_performance_terbaik.pth` (satu folder dengan `app.py`).
+Model berada di `model_performance_terbaik.pth`.
 
 ## Struktur
 - `app.py` – antarmuka & prediksi
